@@ -1,0 +1,26 @@
+# LangChain & LangGraph Orchestration
+langgraph>=0.2.53,<0.3.0
+langchain>=0.3.7,<0.4.0
+langchain-core>=0.3.15,<0.4.0
+langchain-community>=0.3.7,<0.4.0
+
+# Local LLM Integration (Ollama / Gemma 3)
+langchain-ollama>=0.2.0
+
+# 100% Free Local Search & Content Scraping (Zero API Keys)
+duckduckgo-search>=6.3.0
+beautifulsoup4>=4.12.3
+requests>=2.32.3
+
+# Data Validation & State Typing
+pydantic>=2.9.2,<3.0.0
+
+# Web Application Dashboard
+streamlit>=1.32.0
+
+# Document Formatting & Export
+markdown>=3.7
+fpdf2>=2.8.1
+
+# Environment Configuration
+python-dotenv>=1.0.1
